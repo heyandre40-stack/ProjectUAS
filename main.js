@@ -5,12 +5,12 @@
 
 // ---------- Data buku ----------
 const BUKU = [
-  { id: "b1", judul: "Dasar-Dasar Pemrograman", penulis: "Budi Santoso", kategori: "Pemrograman", stok: 5, emoji: "💻", warna: "#cfe8da" },
-  { id: "b2", judul: "Belajar HTML dan CSS", penulis: "Rina Wijaya", kategori: "Web", stok: 4, emoji: "🎨", warna: "#d9e6f7" },
-  { id: "b3", judul: "JavaScript untuk Pemula", penulis: "Andi Pratama", kategori: "Web", stok: 3, emoji: "⚡", warna: "#fbeec2" },
-  { id: "b4", judul: "Algoritma dan Struktur Data", penulis: "Dewi Lestari", kategori: "Pemrograman", stok: 2, emoji: "🧠", warna: "#e8d9f3" },
-  { id: "b5", judul: "Pengembangan Website", penulis: "Fajar Nugroho", kategori: "Web", stok: 4, emoji: "🌐", warna: "#d4efef" },
-  { id: "b6", judul: "Pembelajaran 18+", penulis: "Tim Dosen Killer", kategori: "Umum", stok: 1, emoji: "🔞", warna: "#f8d6d6" }
+  { id: "b1", judul: "Dasar-Dasar Pemrograman", penulis: "Asep Sukarya", kategori: "Pemrograman", stok: 5, emoji: "💻", warna: "#cfe8da" },
+  { id: "b2", judul: "Belajar HTML dan CSS", penulis: "Niko Saputra", kategori: "Web", stok: 4, emoji: "🎨", warna: "#d9e6f7" },
+  { id: "b3", judul: "JavaScript untuk Pemula", penulis: "Muhammad Andre", kategori: "Web", stok: 3, emoji: "⚡", warna: "#fbeec2" },
+  { id: "b4", judul: "Algoritma dan Struktur Data", penulis: "Jingga Dimaseka", kategori: "Pemrograman", stok: 2, emoji: "🧠", warna: "#e8d9f3" },
+  { id: "b5", judul: "Pengembangan Website", penulis: "Saiful Jamil", kategori: "Web", stok: 4, emoji: "🌐", warna: "#d4efef" },
+  { id: "b6", judul: "Pembelajaran 18+", penulis: "Asep Zidan", kategori: "Umum", stok: 1, emoji: "🔞", warna: "#f8d6d6" }
 ];
 
 const TARIF_DENDA = 1000; // rupiah per hari keterlambatan
